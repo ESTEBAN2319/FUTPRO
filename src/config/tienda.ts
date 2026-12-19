@@ -6,8 +6,8 @@ export const TIENDA = {
   nombre: "FUTPRO",
   dominio: "https://futpro.co",
   eslogan: "Calzado de rendimiento para cancha y calle",
-  // ⚠️ PENDIENTE: número de WhatsApp en formato internacional, solo dígitos (57 + celular).
-  whatsapp: "573000000000",
+  // WhatsApp de la empresa en formato internacional, solo dígitos (+57 310 583 3568).
+  whatsapp: "573105833568",
   // ⚠️ PENDIENTE
   email: "ventas@futpro.co",
   instagram: "https://instagram.com/futpro.co",

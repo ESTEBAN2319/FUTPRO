@@ -13,11 +13,11 @@ export const FAQ = [
   },
   {
     p: "¿Qué suela debo elegir?",
-    r: "Tacos para césped natural, grama sintética para canchas sintéticas de barrio y suela plana para fútbol sala en coliseo. Mira la guía de superficies más abajo o escríbenos.",
+    r: "Taches para césped natural, grama sintética para canchas sintéticas de barrio y suela plana para fútbol sala en coliseo. Mira la guía de superficies más abajo o escríbenos.",
   },
   {
     p: "¿Cómo cuido mis guayos?",
-    r: "Límpialos con cepillo suave y agua tibia después de jugar, sécalos a la sombra con papel por dentro (nunca al sol ni con secador) y guárdalos en una bolsa ventilada. No uses guayos de tacos sobre concreto.",
+    r: "Límpialos con cepillo suave y agua tibia después de jugar, sécalos a la sombra con papel por dentro (nunca al sol ni con secador) y guárdalos en una bolsa ventilada. No uses guayos de taches sobre concreto.",
   },
   {
     p: "¿Cómo encuentro un modelo del catálogo?",

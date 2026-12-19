@@ -102,12 +102,12 @@ export function Hero() {
             const n = PRODUCTOS.filter((p) => p.categoria === c.id).length;
             return (
               <li key={c.id}>
-                <button onClick={() => irA(c.id)} className="group relative flex h-full w-full items-center gap-3 overflow-hidden rounded-2xl bg-carbon p-3 text-left ring-1 ring-white/10 transition hover:ring-oro">
-                  <span className="size-16 shrink-0 overflow-hidden rounded-xl bg-white md:size-20">
+                <button onClick={() => irA(c.id)} className="group relative flex h-full w-full items-center gap-2.5 overflow-hidden rounded-2xl bg-carbon p-2.5 text-left md:gap-3 md:p-3 ring-1 ring-white/10 transition hover:ring-oro">
+                  <span className="size-12 shrink-0 overflow-hidden rounded-lg bg-white md:size-20 md:rounded-xl">
                     <FotoModelo img={img} className="h-full w-full object-cover transition group-hover:scale-110" sizes="80px" />
                   </span>
                   <span>
-                    <span className="titulo block text-xl group-hover:text-oro md:text-2xl">{c.corto}</span>
+                    <span className="titulo block text-lg leading-none group-hover:text-oro md:text-2xl">{c.corto}</span>
                     <span className="text-xs text-white/60">{n} modelos</span>
                   </span>
                 </button>

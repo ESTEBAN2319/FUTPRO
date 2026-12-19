@@ -95,7 +95,7 @@ export function Carrito() {
                   <div className="mt-2 flex items-center gap-2">
                     <select
                       aria-label="Talla"
-                      className="rounded-md border border-ink/15 bg-white px-2 py-1 text-sm"
+                      className="rounded-md border border-ink/15 bg-white px-2 py-1.5 text-base sm:text-sm"
                       value={l.talla}
                       onChange={(e) => dispatch({ t: "talla", id: l.id, talla: l.talla, nueva: e.target.value })}
                     >

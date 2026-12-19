@@ -10,9 +10,9 @@ import { IcoMas, IcoMenos, IcoWhatsApp } from "./Iconos";
 import { SelectorTalla } from "./SelectorTalla";
 
 const SUELA_TXT: Record<string, string> = {
-  FG: "Suela de tacos para césped natural y sintético de pasto largo",
-  AG: "Suela de tacos cortos para césped sintético",
-  TF: "Suela de goma con taquitos para grama sintética y canchas de barrio",
+  FG: "Suela de taches para césped natural y sintético de pasto largo",
+  AG: "Suela de taches cortos para césped sintético",
+  TF: "Suela de goma con tachitos para grama sintética y canchas de barrio",
   IC: "Suela plana de goma para fútbol sala y cancha cubierta",
   Cancha: "Suela de goma para cancha de madera y cemento",
   Urbana: "Suela de uso diario",
@@ -79,7 +79,7 @@ export function PanelCompra({ p, alAgregar, tituloComoH1 = false }: { p: Product
         ) : (
           <>
             <SelectorTalla tallas={p.tallas} valor={talla} onChange={(t) => (setTalla(t), setErrorTalla(false))} error={errorTalla} />
-            <div className="flex items-center gap-3">
+            <div className="sticky bottom-0 z-10 -mx-5 flex items-center gap-3 border-t border-ink/10 bg-hueso/95 px-5 pb-[calc(0.75rem+env(safe-area-inset-bottom))] pt-3 backdrop-blur md:static md:mx-0 md:border-0 md:bg-transparent md:p-0 md:backdrop-blur-none">
               <div className="flex items-center rounded-xl border border-ink/15 bg-white">
                 <button className="p-3" aria-label="Restar" onClick={() => setCant((c) => Math.max(1, c - 1))}>
                   <IcoMenos className="size-4" />

@@ -19,9 +19,14 @@
   --font-sans: var(--font-inter), system-ui, sans-serif;
 }
 
+/* Alto del header fijo: en celular incluye la fila del buscador */
+:root { --alto-header: 110px; }
+@media (min-width: 640px) { :root { --alto-header: 60px; } }
+
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 5rem;
+  scroll-padding-top: calc(var(--alto-header) + 1rem);
+  -webkit-tap-highlight-color: transparent;
 }
 body {
   background: var(--color-hueso);
@@ -50,7 +55,7 @@ body {
 .btn-linea { @apply btn border border-ink/20 bg-white hover:border-ink; }
 
 .campo {
-  @apply w-full rounded-lg border border-ink/15 bg-white px-3 py-2.5 text-sm outline-none transition placeholder:text-ink/40 focus:border-oro focus:ring-2 focus:ring-oro/30;
+  @apply w-full rounded-lg border border-ink/15 bg-white px-3 py-2.5 text-base outline-none sm:text-sm transition placeholder:text-ink/40 focus:border-oro focus:ring-2 focus:ring-oro/30;
 }
 
 .scroll-fino { scrollbar-width: thin; }

@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { TIENDA } from "@/config/tienda";
 import { CATEGORIAS } from "@/lib/catalogo";
 import { linkWhatsApp } from "@/lib/pedido";
@@ -31,16 +32,9 @@ export function Estructura({ children }: { children: React.ReactNode }) {
 }
 
 function BotonWhatsApp() {
-  const { pares, abrirCarrito } = useTienda();
+  const enFicha = usePathname().startsWith("/modelo/");
   return (
-    <div className="fixed bottom-4 right-4 z-30 flex flex-col items-end gap-2">
-      {pares > 0 && (
-        <div className="md:hidden">
-          <button onClick={() => abrirCarrito(true)} className="btn-negro rounded-full shadow-xl ring-1 ring-white/20">
-            Ver carrito ({pares})
-          </button>
-        </div>
-      )}
+    <div className={`fixed bottom-[calc(1rem+env(safe-area-inset-bottom))] right-4 z-30 flex-col items-end gap-2 ${enFicha ? "hidden md:flex" : "flex"}`}>
       <a
         href={linkWhatsApp("Hola FUTPRO, tengo una pregunta sobre el catálogo.")}
         target="_blank"
@@ -96,7 +90,7 @@ function Footer() {
           </ul>
         </div>
       </div>
-      <p className="border-t border-white/10 py-5 text-center text-xs text-white/40">
+      <p className="border-t border-white/10 px-4 pb-24 pt-5 text-center text-xs text-white/40 md:pb-5">
         © {new Date().getFullYear()} FUTPRO.CO · Precios en pesos colombianos (COP).
       </p>
     </footer>

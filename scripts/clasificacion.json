@@ -1,7 +1,7 @@
 {
   "_nota": "Clasificación inicial hecha revisando visualmente las 80 páginas del PDF. Las reglas se evalúan en orden; la primera que contiene el modelo gana. Rangos = [desde, hasta]. PRECIOS: valores de ejemplo en COP, reemplazar por los reales.",
   "reglas": [
-    { "categoria": "futbol", "subcategoria": "Campo (tacos)", "suela": "FG",
+    { "categoria": "futbol", "subcategoria": "Campo (taches)", "suela": "FG",
       "modelos": [[1, 32], 36, 49, [59, 62], [73, 76], [129, 133], [152, 159], 318] },
     { "categoria": "turf-sala", "subcategoria": "Grama sintética", "suela": "TF",
       "modelos": [[50, 58], 98] },
@@ -9,11 +9,11 @@
       "modelos": [[83, 89], [95, 97], [107, 121], [126, 128], 134, [141, 148], 160, 166] },
     { "categoria": "basquet", "subcategoria": "Cancha cubierta", "suela": "Cancha",
       "modelos": [33, 35, [37, 41], [43, 48], [66, 72], [90, 94], 106, 122, 123, 125, 140, [149, 151], [163, 165], 188, 189, 215, 270] },
-    { "categoria": "urbano", "subcategoria": "Para correr", "suela": "Urbana",
+    { "categoria": "urbano", "subcategoria": "Running", "suela": "Urbana",
       "modelos": [34, 139, 167, 176, 187, 197, 224, 245, 246, 249, 268, 282, 298] },
-    { "categoria": "urbano", "subcategoria": "Zuecos y sandalias", "suela": "Urbana",
+    { "categoria": "urbano", "subcategoria": "Sandalias", "suela": "Urbana",
       "modelos": [170, 171, [181, 184], 213] },
-    { "categoria": "urbano", "subcategoria": "Patineta", "suela": "Urbana",
+    { "categoria": "urbano", "subcategoria": "Skate", "suela": "Urbana",
       "modelos": [[225, 227]] }
   ],
   "porDefecto": { "categoria": "urbano", "subcategoria": "Casual", "suela": "Urbana" },

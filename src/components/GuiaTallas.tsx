@@ -20,8 +20,8 @@ export const TABLA_TALLAS = [
 ];
 
 export const SUPERFICIES = [
-  { suela: "FG", nombre: "Tacos – terreno firme", uso: "Césped natural firme. Funciona en sintético de pasto largo.", evita: "Concreto y grama muy dura" },
-  { suela: "AG", nombre: "Tacos cortos – césped artificial", uso: "Césped sintético de última generación.", evita: "Barro profundo" },
+  { suela: "FG", nombre: "Taches – terreno firme", uso: "Césped natural firme. Funciona en sintético de pasto largo.", evita: "Concreto y grama muy dura" },
+  { suela: "AG", nombre: "Taches cortos – césped artificial", uso: "Césped sintético de última generación.", evita: "Barro profundo" },
   { suela: "TF", nombre: "Grama sintética", uso: "Grama sintética corta, canchas de barrio, fútbol 5 y 8.", evita: "Césped natural húmedo" },
   { suela: "IC", nombre: "Fútbol sala – cancha cubierta", uso: "Microfútbol y fútbol sala en coliseo, madera o cemento liso.", evita: "Grama (pierde agarre)" },
 ];

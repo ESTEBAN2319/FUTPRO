@@ -4,15 +4,15 @@ import type { CategoriaId, Producto } from "./types";
 export const PRODUCTOS = data as Producto[];
 
 export const CATEGORIAS: { id: CategoriaId; nombre: string; corto: string; descripcion: string; hero: string }[] = [
-  { id: "futbol", nombre: "Fútbol campo", corto: "Fútbol", descripcion: "Guayos de tacos para césped natural y sintético", hero: "003" },
+  { id: "futbol", nombre: "Fútbol campo", corto: "Fútbol", descripcion: "Guayos de taches para césped natural y sintético", hero: "003" },
   { id: "turf-sala", nombre: "Sintética y sala", corto: "Sintética / Sala", descripcion: "Para grama sintética y cancha cubierta", hero: "087" },
   { id: "basquet", nombre: "Básquet", corto: "Básquet", descripcion: "Amortiguación y soporte para la duela", hero: "047" },
-  { id: "urbano", nombre: "Urbano", corto: "Urbano", descripcion: "Casual, para correr y clásicos del día a día", hero: "194" },
+  { id: "urbano", nombre: "Urbano", corto: "Urbano", descripcion: "Casual, running y clásicos del día a día", hero: "194" },
 ];
 
 /** Etiqueta corta en español para el tipo de suela. */
 export const SUELA_ETIQUETA: Record<string, string> = {
-  FG: "Tacos", AG: "Tacos", TF: "Sintética", IC: "Sala", Cancha: "Básquet", Urbana: "Urbano",
+  FG: "Taches", AG: "Taches", TF: "Sintética", IC: "Sala", Cancha: "Básquet", Urbana: "Urbano",
 };
 
 export const nombreCategoria = (id: CategoriaId) => CATEGORIAS.find((c) => c.id === id)?.nombre ?? id;
@@ -37,7 +37,7 @@ const norm = (s: string) =>
   s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim();
 
 const SINONIMOS: Record<string, CategoriaId> = {
-  futbol: "futbol", campo: "futbol", botin: "futbol", botines: "futbol", guayos: "futbol", guayo: "futbol", fg: "futbol", tacos: "futbol",
+  futbol: "futbol", campo: "futbol", botin: "futbol", botines: "futbol", guayos: "futbol", guayo: "futbol", fg: "futbol", tacos: "futbol", taches: "futbol", tache: "futbol",
   turf: "turf-sala", tf: "turf-sala", sala: "turf-sala", futsal: "turf-sala", microfutbol: "turf-sala", ic: "turf-sala", sintetica: "turf-sala", grama: "turf-sala",
   basquet: "basquet", basket: "basquet", baloncesto: "basquet", basketball: "basquet",
   urbano: "urbano", urbana: "urbano", lifestyle: "urbano", tenis: "urbano", running: "urbano", casual: "urbano",

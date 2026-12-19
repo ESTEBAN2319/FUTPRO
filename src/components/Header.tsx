@@ -58,9 +58,9 @@ function Buscador({ className = "" }: { className?: string }) {
         onChange={(e) => cambiar(e.target.value)}
         onFocus={() => setFoco(true)}
         onBlur={() => setTimeout(() => setFoco(false), 150)}
-        placeholder="Busca “045”, “MODELO 318”, “sala”…"
+        placeholder="Busca por número: 045, 318…"
         aria-label="Buscar modelo o categoría"
-        className="h-10 w-full rounded-full border border-white/15 bg-white/10 pl-9 pr-9 text-sm text-white outline-none placeholder:text-white/40 focus:border-oro focus:bg-white/15"
+        className="h-10 w-full rounded-full border border-white/15 bg-white/10 pl-9 pr-9 text-base text-white sm:text-sm outline-none placeholder:text-white/40 focus:border-oro focus:bg-white/15"
       />
       {valor && (
         <button type="button" aria-label="Limpiar búsqueda" onClick={() => cambiar("")} className="absolute right-2 top-1/2 -translate-y-1/2 p-1 text-white/60 hover:text-white">

@@ -24,7 +24,7 @@ Fuente única: **`data/catalogo.json`** (tipado en `src/lib/types.ts`). Se puede
 | `codigo` | `"MODELO 045"` | lo que busca el cliente |
 | `nombre` | string | por defecto "Modelo 045"; editable |
 | `categoria` | `futbol` \| `turf-sala` \| `basquet` \| `urbano` | |
-| `subcategoria` | string | Campo (tacos), Grama sintética, Fútbol sala, Cancha cubierta, Casual, Para correr, Zuecos y sandalias, Patineta |
+| `subcategoria` | string | Campo (taches), Grama sintética, Fútbol sala, Cancha cubierta, Casual, Running, Sandalias, Skate |
 | `suela` | `FG` \| `AG` \| `TF` \| `IC` \| `Cancha` \| `Urbana` | |
 | `colores` | string[] | vacío: **pendiente**, se usa en la búsqueda |
 | `tallas` | `{ talla, stock }[]` | `stock:false` deshabilita la talla |
@@ -91,12 +91,13 @@ src/components/
 
 - **Paleta** (del logo): negro `#0B0B0C` / carbón `#16171A`, dorado `#E3B23C` (hover `#F6D27A`, texto sobre claro `#B8871B`), hueso `#F6F4EF` de fondo, WhatsApp `#1FAA53`, rojo `#E5484D` (errores).
 - **Tipografía**: Barlow Condensed 800 en mayúsculas para títulos y códigos de modelo (lectura tipo dorsal); Inter para texto y formularios.
-- **Microcopy**: "Juega en otro nivel", "Busca “045”, “MODELO 318”, “sala”…", "Vista rápida", "Hablar con un asesor", "Enviar carrito por WhatsApp", "No encontramos ese modelo → Preguntar por WhatsApp", "Acierta a la primera".
+- **Microcopy**: "Juega en otro nivel", "Busca “045”, “MODELO 318”, “sala”…", "Vista rápida", "Hablar con un asesor", "Enviar carrito por WhatsApp", "No encontramos ese modelo → Preguntar por WhatsApp", "Encuentra tu talla perfecta".
 
 ## 4. Checklist pre-lanzamiento
 
 Datos que el PDF no trae (todo en `src/config/tienda.ts` y `data/catalogo.json`):
-- [ ] Número real de WhatsApp (`TIENDA.whatsapp`, hoy `573000000000`), email e Instagram
+- [x] WhatsApp de la empresa: +57 310 583 3568 (`TIENDA.whatsapp`)
+- [ ] Correo e Instagram reales
 - [ ] Precios reales por modelo (hoy son precios base de ejemplo por categoría)
 - [ ] Stock por talla (`stock:false`) y `agotado`
 - [ ] Revisar clasificación y suela de cada modelo (especialmente FG vs AG)

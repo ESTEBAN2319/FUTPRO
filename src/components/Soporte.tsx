@@ -14,7 +14,7 @@ export function Soporte() {
       <section id="tallas" className="bg-white">
         <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 lg:grid-cols-[1fr_1.4fr]">
           <div>
-            <p className="text-xs font-bold uppercase tracking-widest text-oro-oscuro">Acierta a la primera</p>
+            <p className="text-xs font-bold uppercase tracking-widest text-oro-oscuro">Encuentra tu talla perfecta</p>
             <h2 className="titulo mt-1 text-4xl md:text-5xl">Guía de tallas y superficies</h2>
             <p className="mt-3 text-ink/70">
               Mide tu pie, compara con la tabla y elige la suela según dónde juegas. ¿Dudas con la horma de un modelo específico? Pregúntanos con el número del catálogo.
