@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+/* Paleta FUTPRO: negro cancha nocturna + dorado del logo */
+@theme {
+  --color-ink: #0b0b0c;
+  --color-carbon: #16171a;
+  --color-grafito: #24262b;
+  --color-oro: #e3b23c;
+  --color-oro-claro: #f6d27a;
+  --color-oro-oscuro: #b8871b;
+  --color-hueso: #f6f4ef;
+  --color-niebla: #e7e5e0;
+  --color-cesped: #1f9d55;
+  --color-alerta: #e5484d;
+}
+
+@theme inline {
+  --font-display: var(--font-barlow), "Arial Narrow", sans-serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+body {
+  background: var(--color-hueso);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+.titulo {
+  font-family: var(--font-display);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+  line-height: 0.95;
+}
+
+.chip {
+  @apply inline-flex items-center gap-1 rounded-full border px-3 py-1.5 text-sm font-medium transition;
+}
+
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 text-sm font-bold uppercase tracking-wide transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-oro disabled:cursor-not-allowed disabled:opacity-40;
+}
+.btn-oro { @apply btn bg-oro text-ink hover:bg-oro-claro; }
+.btn-negro { @apply btn bg-ink text-white hover:bg-grafito; }
+.btn-wa { @apply btn bg-[#1faa53] text-white hover:bg-[#178a43]; }
+.btn-linea { @apply btn border border-ink/20 bg-white hover:border-ink; }
+
+.campo {
+  @apply w-full rounded-lg border border-ink/15 bg-white px-3 py-2.5 text-sm outline-none transition placeholder:text-ink/40 focus:border-oro focus:ring-2 focus:ring-oro/30;
+}
+
+.scroll-fino { scrollbar-width: thin; }
+
+@keyframes entrar-derecha { from { transform: translateX(100%); } to { transform: none; } }
+@keyframes aparecer { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.anim-drawer { animation: entrar-derecha 0.25s ease-out; }
+.anim-aparecer { animation: aparecer 0.2s ease-out; }
+
+/* Muro de producto de la portada: columnas que suben/bajan en bucle */
+@keyframes muro-subir { from { transform: translateY(0); } to { transform: translateY(calc(-50% - 0.5rem)); } }
+.muro { mask-image: linear-gradient(to bottom, transparent, #000 12%, #000 88%, transparent); }
+.muro-col { animation: muro-subir 50s linear infinite; will-change: transform; }
+.muro-reversa { animation-direction: reverse; }
+.muro:hover .muro-col { animation-play-state: paused; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .anim-drawer, .anim-aparecer, .muro-col { animation: none; }
+}
