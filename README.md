@@ -2,6 +2,8 @@
 
 Tienda estática (Next.js 16 + React 19 + TypeScript + Tailwind 4) construida a partir de `source/Catalogo_FutPro_corregido.pdf` (80 páginas, MODELO 001–318).
 
+> El PDF del catálogo es material interno: se guarda solo en tu computador (`source/`, ignorado por git) y no se sube al repositorio.
+
 ```bash
 npm install
 npm run catalogo   # (opcional) re-extrae las fotos del PDF → public/modelos + data/catalogo.json

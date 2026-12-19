@@ -7,3 +7,7 @@ next-env.d.ts
 .playwright-mcp
 AGENTS.md
 CLAUDE.md
+
+# Material interno de la empresa (no se sube)
+source/
+*.pdf
